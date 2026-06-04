@@ -1,0 +1,59 @@
+{
+  "siteId": "plant-cutting-propagation",
+  "generatedAt": "2026-06-04T11:35:54.571742",
+  "categories": [
+    "beginner-plant-cutting-propagation",
+    "advanced-plant-cutting-propagation",
+    "tips-plant-cutting-propagation",
+    "history-plant-cutting-propagation",
+    "trending-plant-cutting-propagation",
+    "tutorials-plant-cutting-propagation"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-plant-cutting-propagation",
+      "category_name": "Beginner Plant Cutting Propagation"
+    },
+    {
+      "category_slug": "advanced-plant-cutting-propagation",
+      "category_name": "Advanced Plant Cutting Propagation"
+    },
+    {
+      "category_slug": "tips-plant-cutting-propagation",
+      "category_name": "Plant Cutting Propagation Tips"
+    },
+    {
+      "category_slug": "history-plant-cutting-propagation",
+      "category_name": "Plant Cutting Propagation History"
+    },
+    {
+      "category_slug": "trending-plant-cutting-propagation",
+      "category_name": "Trending Plant Cutting Propagation"
+    },
+    {
+      "category_slug": "tutorials-plant-cutting-propagation",
+      "category_name": "Plant Cutting Propagation Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "plant-cutting-propagation",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "topbar",
+    "site_title": "Plant Cutting Propagation Central",
+    "articles_per_row": 1
+  }
+}

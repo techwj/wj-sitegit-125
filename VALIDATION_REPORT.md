@@ -1,0 +1,88 @@
+# Validation Report - plant-cutting-propagation
+
+Generated: 2026-06-04T11:35:54.571606
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Plant Cutting Propagation
+- ✓ Article word count OK: Beginner Plant Cutting Propagation: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Plant Cutting Propagation
+- ✓ Article word count OK: Beginner Plant Cutting Propagation Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Plant Cutting Propagation
+- ✓ Article word count OK: Beginner Plant Cutting Propagation in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Plant Cutting Propagation
+- ✓ Article word count OK: Common Mistakes in Beginner Plant Cutting Propagation
+- ✓ Article word count OK: Beginner Plant Cutting Propagation for Beginners
+- ✓ Article word count OK: Advanced Beginner Plant Cutting Propagation Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Plant Cutting Propagation
+- ✓ Article word count OK: Advanced Plant Cutting Propagation: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Plant Cutting Propagation
+- ✓ Article word count OK: Advanced Plant Cutting Propagation Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Plant Cutting Propagation
+- ✓ Article word count OK: Advanced Plant Cutting Propagation in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Plant Cutting Propagation
+- ✓ Article word count OK: Common Mistakes in Advanced Plant Cutting Propagation
+- ✓ Article word count OK: Advanced Plant Cutting Propagation for Beginners
+- ✓ Article word count OK: Advanced Advanced Plant Cutting Propagation Techniques
+- ✓ Article word count OK: The Ultimate Guide to Plant Cutting Propagation Tips
+- ✓ Article word count OK: Plant Cutting Propagation Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Plant Cutting Propagation Tips
+- ✓ Article word count OK: Plant Cutting Propagation Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Plant Cutting Propagation Tips
+- ✓ Article word count OK: Plant Cutting Propagation Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Plant Cutting Propagation Tips
+- ✓ Article word count OK: Common Mistakes in Plant Cutting Propagation Tips
+- ✓ Article word count OK: Plant Cutting Propagation Tips for Beginners
+- ✓ Article word count OK: Advanced Plant Cutting Propagation Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Plant Cutting Propagation History
+- ✓ Article word count OK: Plant Cutting Propagation History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Plant Cutting Propagation History
+- ✓ Article word count OK: Plant Cutting Propagation History Tips and Best Practices
+- ✓ Article word count OK: The History of Plant Cutting Propagation History
+- ✓ Article word count OK: Plant Cutting Propagation History in 2026: Current Trends
+- ✓ Article word count OK: Future of Plant Cutting Propagation History
+- ✓ Article word count OK: Common Mistakes in Plant Cutting Propagation History
+- ✓ Article word count OK: Plant Cutting Propagation History for Beginners
+- ✓ Article word count OK: Advanced Plant Cutting Propagation History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Plant Cutting Propagation
+- ✓ Article word count OK: Trending Plant Cutting Propagation: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Plant Cutting Propagation
+- ✓ Article word count OK: Trending Plant Cutting Propagation Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Plant Cutting Propagation
+- ✓ Article word count OK: Trending Plant Cutting Propagation in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Plant Cutting Propagation
+- ✓ Article word count OK: Common Mistakes in Trending Plant Cutting Propagation
+- ✓ Article word count OK: Trending Plant Cutting Propagation for Beginners
+- ✓ Article word count OK: Advanced Trending Plant Cutting Propagation Techniques
+- ✓ Article word count OK: The Ultimate Guide to Plant Cutting Propagation Tutorials
+- ✓ Article word count OK: Plant Cutting Propagation Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Plant Cutting Propagation Tutorials
+- ✓ Article word count OK: Plant Cutting Propagation Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Plant Cutting Propagation Tutorials
+- ✓ Article word count OK: Plant Cutting Propagation Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Plant Cutting Propagation Tutorials
+- ✓ Article word count OK: Common Mistakes in Plant Cutting Propagation Tutorials
+- ✓ Article word count OK: Plant Cutting Propagation Tutorials for Beginners
+- ✓ Article word count OK: Advanced Plant Cutting Propagation Tutorials Techniques
+- ✓ Ad configuration validated
