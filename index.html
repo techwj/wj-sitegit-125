@@ -63,15 +63,21 @@
         body { padding-bottom: 40px; }
     </style>
   
-    <script>
-      window.googletag = window.googletag || {cmd: []};
-      googletag.cmd.push(function() {
-        // 定义普通的 Slot 代替原有的 OutOfPageSlot
-        googletag.defineSlot('/23346110263/ws4_home_multiple-size-1', [320, 50], 'div-gpt-ad-fixed-bottom').addService(googletag.pubads());
-        googletag.pubads().enableSingleRequest();
-        googletag.enableServices();
-      });
-    </script>
+ <script>
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+    // 增加这一行，确保广告请求符合隐私规范
+    googletag.pubads().setPrivacySettings({
+      'restrictDataProcessing': false
+    });
+    
+    googletag.defineSlot('/23346110263/ws4_home_multiple-size-1', [320, 50], 'div-gpt-ad-fixed-bottom').addService(googletag.pubads());
+    
+    // 确保在展示前调用此方法
+    googletag.pubads().enableSingleRequest();
+    googletag.enableServices();
+  });
+</script>
 </head>
 <body>
     <header class="header">
